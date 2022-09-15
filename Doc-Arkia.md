@@ -29,7 +29,8 @@ Api de integração para cadastrar leads no CRM
 | `lead_origin_token`   | `string` | Token para origem do lead (solicitar aos administradores da API) |
 |`campaing_origin_token`| `string` | Código da campanha publicitária caso exista |
 | `observation`         | `string` | Observações Gerais do Lead |
-
+| `name_personal`       | `string` | Nome de Contato Interno |
+| `phone_personal`      | `string` | Telefone de Contato Interno |
 
 ## Exemplo - HTTP (201)
 
@@ -46,6 +47,8 @@ Api de integração para cadastrar leads no CRM
     "lead_type":            "privada",
     "lead_origin_token":     "4L6JDt1R3EkfUFJUYU0rPCbyRJ19bhioYeM313ebhPyLdTWVkIwW9OlR49zt",
     "observation":           "Lead de teste",
+    "name_personal":         "Samuel Lujan",
+    "phone_personal":        "(18) 99155-5538",
 }
 ```
 
